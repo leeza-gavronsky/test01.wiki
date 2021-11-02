@@ -2,4 +2,4 @@
 
 ***
 
-* [link](wikipedia.org)
+* [link](readme.md)
